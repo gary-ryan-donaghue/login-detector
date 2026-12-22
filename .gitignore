@@ -1,0 +1,11 @@
+# Real login data: never publish
+*.evtx
+*.csv
+!sample_logins.csv
+
+# Created by the tool
+report.html
+__pycache__/
+
+# Local settings
+.claude/
