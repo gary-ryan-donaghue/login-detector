@@ -4,6 +4,8 @@ A Python tool that finds possible password guessing in Windows login events, gro
 
 It comes with **made-up sample data** and never changes accounts, firewalls or Windows settings.
 
+![Report listing login incidents from most to least serious, starting with seven likely break-ins](report-screenshot.png)
+
 ## How it was built
 
 I built this project by directing an AI coding agent, Claude Code. The agent wrote the code and tests. I set the goals and limits, tested the results and made the design decisions, including:
